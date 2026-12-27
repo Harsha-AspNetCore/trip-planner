@@ -1,0 +1,71 @@
+[
+  {
+    "city": "San Diego",
+    "state": "CA",
+    "latitude": 32.72,
+    "longitude": -117.16,
+    "attractions": [
+      {"name": "Balboa Park", "category": "park", "cost": 0, "hours": 3},
+      {"name": "San Diego Zoo", "category": "animals", "cost": 76, "hours": 4},
+      {"name": "USS Midway Museum", "category": "museum", "cost": 39, "hours": 3},
+      {"name": "La Jolla Cove", "category": "beach", "cost": 0, "hours": 2},
+      {"name": "Old Town San Diego", "category": "history", "cost": 0, "hours": 2},
+      {"name": "Birch Aquarium", "category": "animals", "cost": 30, "hours": 2},
+      {"name": "Coronado Beach", "category": "beach", "cost": 0, "hours": 3},
+      {"name": "Harbor boat tour", "category": "tour", "cost": 35, "hours": 2}
+    ]
+  },
+  {
+    "city": "Chicago",
+    "state": "IL",
+    "latitude": 41.88,
+    "longitude": -87.63,
+    "attractions": [
+      {"name": "Millennium Park", "category": "park", "cost": 0, "hours": 2},
+      {"name": "Art Institute of Chicago", "category": "museum", "cost": 32, "hours": 3},
+      {"name": "Architecture river cruise", "category": "tour", "cost": 55, "hours": 2},
+      {"name": "Navy Pier", "category": "park", "cost": 0, "hours": 2},
+      {"name": "Field Museum", "category": "museum", "cost": 30, "hours": 3},
+      {"name": "Lincoln Park Zoo", "category": "animals", "cost": 0, "hours": 2}
+    ]
+  },
+  {
+    "city": "Seattle",
+    "state": "WA",
+    "latitude": 47.61,
+    "longitude": -122.33,
+    "attractions": [
+      {"name": "Pike Place Market", "category": "food", "cost": 0, "hours": 2},
+      {"name": "Space Needle", "category": "views", "cost": 39, "hours": 1.5},
+      {"name": "Museum of Pop Culture", "category": "museum", "cost": 33, "hours": 2},
+      {"name": "Ferry to Bainbridge Island", "category": "tour", "cost": 10, "hours": 3},
+      {"name": "Discovery Park", "category": "park", "cost": 0, "hours": 2}
+    ]
+  },
+  {
+    "city": "Boston",
+    "state": "MA",
+    "latitude": 42.36,
+    "longitude": -71.06,
+    "attractions": [
+      {"name": "Freedom Trail", "category": "history", "cost": 0, "hours": 3},
+      {"name": "Museum of Fine Arts", "category": "museum", "cost": 27, "hours": 3},
+      {"name": "New England Aquarium", "category": "animals", "cost": 38, "hours": 2},
+      {"name": "Boston Common", "category": "park", "cost": 0, "hours": 1.5},
+      {"name": "Fenway Park tour", "category": "tour", "cost": 25, "hours": 1.5}
+    ]
+  },
+  {
+    "city": "Austin",
+    "state": "TX",
+    "latitude": 30.27,
+    "longitude": -97.74,
+    "attractions": [
+      {"name": "Texas State Capitol", "category": "history", "cost": 0, "hours": 1.5},
+      {"name": "Barton Springs Pool", "category": "park", "cost": 9, "hours": 2},
+      {"name": "Lady Bird Lake kayaking", "category": "tour", "cost": 25, "hours": 2},
+      {"name": "Bullock Texas State History Museum", "category": "museum", "cost": 15, "hours": 2},
+      {"name": "Congress Avenue Bridge bats", "category": "animals", "cost": 0, "hours": 1.5}
+    ]
+  }
+]

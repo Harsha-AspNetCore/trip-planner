@@ -1,0 +1,21 @@
+# The look of the Trip Planner Agent: Streamlit reads this file when the app starts.
+[theme]
+base = "light"
+primaryColor = "#c2410c"
+backgroundColor = "#f8fafc"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#0f172a"
+borderColor = "#e2e8f0"
+linkColor = "#c2410c"
+font = "system-ui, 'Segoe UI Variable Text', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif"
+headingFontSizes = ["2.25rem", "1.5rem", "1.25rem"]
+headingFontWeights = [700, 650, 600]
+metricValueFontWeight = 650
+baseRadius = "0.75rem"
+buttonRadius = "0.625rem"
+dataframeHeaderBackgroundColor = "#f1f5f9"
+chartCategoricalColors = ["#c2410c", "#0369a1", "#0f766e", "#7c3aed", "#e11d48", "#64748b"]
+
+[theme.sidebar]
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f8fafc"
